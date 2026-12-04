@@ -1170,7 +1170,7 @@ EXPERIMENTAL FEATURES
                 transition:
                     transform var(--essentials-transition-duration) ease-in-out var(--essentials-transition-delay),
                     left var(--essentials-transition-duration) ease-in-out var(--essentials-transition-delay),
-                    width var(--essentials-transition-duration) ease-in-out var(--essentials-transition-delay) !important;
+                    width 0ms ease-in-out var(--transition-delay-fast) !important;
 
                 width: 158px !important;
 
